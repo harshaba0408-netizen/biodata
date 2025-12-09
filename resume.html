@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume - Harsha B A</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Times New Roman", serif;
+            background: #f2f2f2;
+        }
+
+        /* NAVBAR (PHOTO + NAME LEFT, LINKS RIGHT) */
+        .navbar {
+            width: 100%;
+            background-color: #333;
+            padding: 12px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* LEFT SIDE PHOTO + NAME */
+        .nav-left {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .nav-photo {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #4CAF50;
+        }
+
+        .nav-name {
+            font-size: 26px;
+            font-weight: bold;
+            color: white;
+        }
+
+        /* RIGHT SIDE NAV LINKS */
+        .nav-right a {
+            color: white;
+            padding: 10px 18px;
+            text-decoration: none;
+            font-size: 18px;
+            margin-left: 20px;
+            border-radius: 6px;
+        }
+
+        .nav-right a:hover,
+        .nav-right a.active {
+            background-color: #4CAF50;
+            text-decoration: underline;
+        }
+
+        /* Resume Layout */
+        .resume-container {
+            width: 70%;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        /* PROFILE PHOTO INSIDE RESUME PAGE */
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            display: block;
+            margin: auto;
+            border: 3px solid #4CAF50;
+        }
+
+        .name {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 32px;
+            letter-spacing: 2px;
+        }
+
+        .contact {
+            text-align: center;
+            font-size: 16px;
+            color: #555;
+        }
+
+        .section-divider {
+            margin: 25px 0;
+            border: none;
+            border-top: 2px solid #ddd;
+        }
+
+        .section-title {
+            font-size: 22px;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        /* Skills */
+        .skills-container {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .skills-container ul {
+            width: 45%;
+            font-size: 16px;
+            color: #444;
+        }
+
+        /* PRE formatting */
+        pre {
+            font-family: "Times New Roman", serif;
+            font-size: 16px;
+            white-space: pre-wrap;
+        }
+
+        /* EDUCATION SECTION */
+        .education {
+            width: 100%;
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        .edu-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+
+        .edu-left {
+            width: 70%;
+            text-align: left;
+        }
+
+        .edu-right {
+            width: 30%;
+            text-align: right;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR MATCHING BIO-DATA -->
+    <div class="navbar">
+
+        <!-- LEFT SIDE WITH PHOTO + NAME -->
+        <div class="nav-left">
+                        <div class="nav-name">Harsha B A</div>
+        </div>
+
+        <!-- RIGHT SIDE LINKS -->
+        <div class="nav-right">
+            <a href="index.html">Home</a>
+            <a class="active" href="resume.html">Resume</a>
+            <a href="biodata.html">Bio-Data</a>
+        </div>
+
+    </div>
+
+    <!-- RESUME CONTENT -->
+    <div class="resume-container">
+
+        
+        <h1 class="name">Harsha B A</h1>
+
+        <p class="contact">
+            harshaba0408@gmail.com | 6362853662 | Bangalore, India 560023
+        </p>
+
+        <hr class="section-divider">
+
+        <!-- Skills -->
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-container">
+            <ul>
+                <li>Python</li>
+                <li>Operating System</li>
+                <li>Data Structure and Algorithm</li>
+                <li>Java</li>
+            </ul>
+        </div>
+
+        <hr class="section-divider">
+
+        <!-- Projects -->
+        <h2 class="section-title">Project</h2>
+        <ul>
+            <li><b>IOT Soil Humidity Detection</b></li>
+            <pre><i>
+To detect overflow of water and maintain proper amount of water in soil.
+Input: IOT humidity sensor dipped into soil
+Output: If soil humidity is at saturation water stops, otherwise water flows.
+            </i></pre>
+
+            <li><b>AI Driven Ambulance Traffic Decongestion</b></li>
+            <pre><i>
+Ambulances get delayed due to heavy traffic.
+Input: Video and Audio
+Output: Automatically turns GREEN signal for ambulance road.
+            </i></pre>
+        </ul>
+
+        <hr class="section-divider">
+
+        <!-- EDUCATION SECTION -->
+        <h2 class="section-title">Education and Training</h2>
+
+        <div class="education">
+
+            <div class="edu-row">
+                <div class="edu-left">
+                    <b>Stella Maris High School</b><br>
+                    <i>Tiptur, Tumkur</i>
+                </div>
+                <div class="edu-right">
+                    92.8%<br>
+                    2021
+                </div>
+            </div>
+
+            <div class="edu-row">
+                <div class="edu-left">
+                    <b>Govt Boys PU College</b><br>
+                    <i>Science, Tiptur</i>
+                </div>
+                <div class="edu-right">
+                    96%<br>
+                    2023
+                </div>
+            </div>
+
+            <div class="edu-row">
+                <div class="edu-left">
+                    <b>Bangalore Institute of Technology</b><br>
+                    <i>B.E. Computer Science Engineering, VV Puram, Bangalore</i>
+                </div>
+                <div class="edu-right">
+                    2023–2027
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

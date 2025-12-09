@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Website</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+    <script>
+        $(document).ready(function () {
+            $("#welcome-section").hide().fadeIn(2000);
+        });
+    </script>
+
+    <style>
+        /* NAVBAR DESIGN */
+        .navbar {
+            width: 100%;
+            background-color: #333;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: white;
+            font-family: "Times New Roman", serif; /* FONT ADDED */
+        }
+
+        /* LEFT SIDE: PHOTO + NAME */
+        .left-section {
+            display: flex;
+            align-items: center;
+        }
+
+        .profile-img {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            margin-right: 15px;
+            object-fit: cover;
+            border: 2px solid #4CAF50;
+        }
+
+        .name-text {
+            font-size: 22px;
+            font-weight: bold;
+            color: white;
+            font-family: "Times New Roman", serif; /* FONT ADDED */
+        }
+
+        /* RIGHT SIDE: NAVIGATION */
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+            margin-left: 20px;
+            font-size: 18px;
+            font-family: "Times New Roman", serif; /* FONT ADDED */
+        }
+
+        .navbar a:hover,
+        .navbar a.active {
+            background-color: #4CAF50;
+            border-radius: 5px;
+            text-decoration: underline;
+        }
+
+        body {
+            font-family: "Times New Roman", serif; /* FULL PAGE FONT */
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <div class="navbar">
+        
+        <!-- LEFT SIDE: PHOTO + NAME -->
+        <div id="welcome-section" class="left-section">
+            <img src="C:\Users\Guruk\OneDrive\Pictures\Camera Roll\guru.jpg" class="profile-img" alt="My Photo">
+            <div class="name-text">Gurukiran H S</div>
+        </div>
+
+        <!-- RIGHT SIDE: LINKS -->
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="resume.html">Resume</a>
+            <a href="biodata.html">Bio-Data</a>
+        </div>
+
+    </div>
+
+    <h2 style="text-align:center; margin-top:20px; color:#444; font-size:50px">
+        ✨ Welcome to My Personal Website ✨
+    </h2>
+
+</body>
+</html>

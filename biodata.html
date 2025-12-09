@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bio-Data</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Times New Roman", serif;
+            background-color: #f2f2f2;
+        }
+
+        /* NAVBAR WITH PHOTO & NAME LEFT */
+        .navbar {
+            width: 100%;
+            background-color: #333;
+            padding: 12px 20px;
+            display: flex;
+            justify-content: space-between; /* LEFT + RIGHT */
+            align-items: center;
+        }
+
+        /* LEFT SECTION (PHOTO + NAME) */
+        .nav-left {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .nav-photo {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            border: 2px solid #4CAF50;
+            object-fit: cover;
+        }
+
+        .nav-name {
+            font-size: 26px;
+            font-weight: bold;
+            color: white;
+        }
+
+        /* RIGHT SIDE LINKS */
+        .nav-right a {
+            color: white;
+            padding: 10px 18px;
+            text-decoration: none;
+            font-size: 18px;
+            margin-left: 20px;
+            border-radius: 6px;
+        }
+
+        .nav-right a:hover,
+        .nav-right a.active {
+            background-color: #4CAF50;
+            border-radius: 5px;
+            text-decoration: underline;
+        }
+
+        /* PAGE TITLE */
+        h1 {
+            text-align: center;
+            margin-top: 25px;
+            font-size: 36px;
+            color: #333;
+            text-decoration: underline;
+        }
+
+        /* SINGLE BIO-DATA CONTAINER */
+        .single-box {
+            width: 80%;
+            margin: 35px auto;
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.3);
+            display: flex;
+            justify-content: space-between;
+            gap: 50px;
+        }
+
+        /* LEFT INFO BOX */
+        .left-info {
+            width: 65%;
+            font-size: 20px;
+        }
+
+        .section-title {
+            font-size: 26px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #222;
+            text-decoration: underline;
+            margin-top: 20px;
+        }
+
+        .info-block {
+            margin-bottom: 15px;
+            line-height: 30px;
+        }
+
+        .info-label {
+            font-weight: bold;
+            font-size: 22px;
+        }
+
+        /* RIGHT PHOTO BOX */
+        .right-photo {
+            width: 30%;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #4CAF50;
+            margin-bottom: 15px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+
+                   <div class="nav-name">Harsha B A</div>
+        </div>
+
+        <!-- RIGHT SIDE LINKS -->
+        <div class="nav-right">
+            <a href="index.html">Home</a>
+            <a href="resume.html">Resume</a>
+            <a class="active" href="biodata.html">Bio-Data</a>
+        </div>
+
+    </div>
+
+    <h1>Bio-Data</h1>
+
+    <!-- BIO-DATA CONTAINER -->
+    <div class="single-box">
+
+        <!-- LEFT SIDE INFORMATION -->
+        <div class="left-info">
+
+            <div class="section-title">Personal Information</div>
+
+            <div class="info-block"><span class="info-label">Name:</span> Harsha B A</div>
+            <div class="info-block"><span class="info-label">Father Name:</span> Ananth B N</div>
+            <div class="info-block"><span class="info-label">Mother Name:</span> Lalitha M R</div>
+            <div class="info-block"><span class="info-label">Date of Birth:</span> 04-08-2005</div>
+            <div class="info-block"><span class="info-label">Gender:</span> Male</div>
+            <div class="info-block"><span class="info-label">Nationality:</span> Indian</div>
+            <div class="info-block"><span class="info-label">Languages Known:</span> English, Kannada, Hindi</div>
+            <div class="info-block"><span class="info-label">Permanent Address:</span> Tumkur, Karnataka</div>
+            <div class="info-block"><span class="info-label">Temporary Address:</span> Bangalore, Karnataka</div>
+
+            <div class="section-title">College Qualifications</div>
+
+            <div class="info-block">
+                <b>SSLC:</b> Stella Maris High School — 92.8% (2021)
+            </div>
+
+            <div class="info-block">
+                <b>PUC (Science):</b> Govt Boys PU College — 92% (2023)
+            </div>
+
+            <div class="info-block">
+                <b>B.E. CSE:</b> Bangalore Institute of Technology — 2023–2027
+            </div>
+
+            <div class="section-title">Hobbies</div>
+            <div class="info-block">
+                • Coding<br>
+                • Playing Cricket<br>
+                • Listening to Music<br>
+                • Reading Tech Blogs
+            </div>
+        </div>
+
+        
+    </div>
+
+</body>
+</html>
